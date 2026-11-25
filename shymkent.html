@@ -1340,7 +1340,7 @@ function renderPeriods() {
     row.style.display = 'none';
     row.className = 'custom-months-row';
     row.innerHTML = `
-      <input id="custom-months-input" class="custom-months-input" type="number" min="1" max="36"
+      <input id="custom-months-input" class="custom-months-input" type="number" min="1" max="36" step="0.5"
         placeholder="1" oninput="onCustomMonthsChange(this)">
       <div>
         <div class="custom-months-label">${t('custom.months')}</div>
@@ -1352,9 +1352,9 @@ function renderPeriods() {
     dateRow.className = 'date-calc-row';
     dateRow.innerHTML = `
       <span class="date-calc-title">📅 ${t('date.calc.title')}</span>
-      <input type="date" id="date-start" class="date-input" oninput="onDateRangeChange()">
+      <input type="date" id="date-start" class="date-input" oninput="onDateRangeChange()" onchange="onDateRangeChange()">
       <span class="date-sep">→</span>
-      <input type="date" id="date-end" class="date-input" oninput="onDateRangeChange()">
+      <input type="date" id="date-end" class="date-input" oninput="onDateRangeChange()" onchange="onDateRangeChange()">
       <div id="date-calc-result" class="date-calc-result"></div>`;
     container.appendChild(dateRow);
   }
