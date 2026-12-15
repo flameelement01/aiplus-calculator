@@ -424,8 +424,8 @@ function t(key,...args){ const v=TR[lang][key]; return typeof v==='function'?v(.
 
 const GRADES = {
   '345':{ labelKey:'g.345', customTiers:[
-    {min:1,max:3,monthly:146333},{min:4,max:6,monthly:136683},
-    {min:7,max:9,monthly:126856},{min:10,max:Infinity,monthly:116725},
+    {min:1,max:3,monthly:146333},{min:3.5,max:6,monthly:136683},
+    {min:6.5,max:9,monthly:126856},{min:9.5,max:Infinity,monthly:116725},
   ], periods:[
     { labelKey:'p.6m',  total:820100,  monthly:136683 },
     { labelKey:'p.9m',  total:1141700, monthly:126856 },
@@ -435,12 +435,12 @@ const GRADES = {
     { labelKey:'p.4m',  total:546732, monthly:136683 },
     { labelKey:'p.55m', total:751757, monthly:136683 },
   ], customTiers:[
-    {min:1,max:3,monthly:146333},{min:4,max:6,monthly:136683},
-    {min:7,max:9,monthly:126856},{min:10,max:Infinity,monthly:116725},
+    {min:1,max:3,monthly:146333},{min:3.5,max:6,monthly:136683},
+    {min:6.5,max:9,monthly:126856},{min:9.5,max:Infinity,monthly:116725},
   ]},
   '10':{ labelKey:'g.10', customTiers:[
-    {min:3,max:6,monthly:153700},{min:7,max:9,monthly:146522},
-    {min:10,max:Infinity,monthly:131158},
+    {min:3,max:6,monthly:153700},{min:6.5,max:9,monthly:146522},
+    {min:9.5,max:Infinity,monthly:131158},
   ], periods:[
     { labelKey:'p.6m',  total:921900,  monthly:153650 },
     { labelKey:'p.9m',  total:1318700, monthly:146522 },
@@ -450,8 +450,8 @@ const GRADES = {
     { labelKey:'p.4m',  total:664732,  monthly:166183 },
     { labelKey:'p.7m',  total:1025654, monthly:146522 },
   ], customTiers:[
-    {min:1,max:3,monthly:166183},{min:4,max:6,monthly:166183},
-    {min:7,max:9,monthly:146522},{min:10,max:Infinity,monthly:131158},
+    {min:1,max:3,monthly:166183},{min:3.5,max:6,monthly:166183},
+    {min:6.5,max:9,monthly:146522},{min:9.5,max:Infinity,monthly:131158},
   ]},
 };
 const DISCOUNTS = {
